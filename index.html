@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Turn any codebase into an interactive knowledge graph you can explore, search, and learn from."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Understand Anything — Graphs that teach the codebase</title>
+    <link rel="stylesheet" href="/_astro/index.f4V6AZhL.css" />
+  </head>
+  <body>
+    <nav class="nav" id="nav" data-astro-cid-dmqpwcec>
+      <div class="nav-inner" data-astro-cid-dmqpwcec>
+        <a href="/" class="nav-logo" data-astro-cid-dmqpwcec
+          >Understand Anything</a
+        >
+        <div class="nav-links" data-astro-cid-dmqpwcec>
+          <a
+            href="https://github.com/Lum1104/Understand-Anything"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="nav-github"
+            data-astro-cid-dmqpwcec
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="currentColor"
+              aria-hidden="true"
+              data-astro-cid-dmqpwcec
+            >
+              <path
+                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"
+                data-astro-cid-dmqpwcec
+              ></path>
+            </svg>
+            <span data-astro-cid-dmqpwcec>GitHub</span>
+          </a>
+          <a href="#install" class="nav-cta" data-astro-cid-dmqpwcec
+            >Get Started</a
+          >
+        </div>
+      </div>
+    </nav>
+    <script type="module">
+      const e = document.getElementById("nav");
+      e &&
+        window.addEventListener("scroll", () => {
+          e.classList.toggle("scrolled", window.scrollY > 50);
+        });
+    </script>
+    <section class="hero" data-astro-cid-bbe6dxrz>
+      <div class="hero-bg" data-astro-cid-bbe6dxrz>
+        <img
+          src="/images/hero.jpg"
+          alt=""
+          class="hero-bg-img"
+          loading="eager"
+          data-astro-cid-bbe6dxrz
+        />
+        <div class="hero-overlay" data-astro-cid-bbe6dxrz></div>
+      </div>
+      <div class="hero-content" data-astro-cid-bbe6dxrz>
+        <span class="hero-badge anim anim-1" data-astro-cid-bbe6dxrz
+          >AI-Powered Code Understanding</span
+        >
+        <h1 class="hero-title anim anim-2" data-astro-cid-bbe6dxrz>
+          <span
+            style="
+              display: inline-block;
+              background: linear-gradient(135deg, #c9867a, #b8865c, #d4a574);
+              -webkit-background-clip: text;
+              -webkit-text-fill-color: transparent;
+              background-clip: text;
+            "
+            data-astro-cid-bbe6dxrz
+            >Understand</span
+          >&nbsp;Anything
+        </h1>
+        <p class="hero-tagline anim anim-3" data-astro-cid-bbe6dxrz>
+          Other tools show you a
+          <span class="hero-problem" data-astro-cid-bbe6dxrz>hairball</span>. We
+          <span class="hero-value" data-astro-cid-bbe6dxrz>teach</span> you the
+          codebase.
+        </p>
+        <div class="hero-pillars anim anim-4" data-astro-cid-bbe6dxrz>
+          <span class="pillar" data-astro-cid-bbe6dxrz
+            >Structure & Dependencies</span
+          >
+          <span class="pillar-dot" data-astro-cid-bbe6dxrz>&middot;</span>
+          <span class="pillar" data-astro-cid-bbe6dxrz>Business Logic</span>
+          <span class="pillar-dot" data-astro-cid-bbe6dxrz>&middot;</span>
+          <span class="pillar" data-astro-cid-bbe6dxrz>Guided Tours</span>
+        </div>
+        <div class="hero-actions anim anim-5" data-astro-cid-bbe6dxrz>
+          <a href="#install" class="hero-cta" data-astro-cid-bbe6dxrz
+            >Get Started</a
+          >
+          <a href="/demo/" class="hero-demo" data-astro-cid-bbe6dxrz
+            >Live Demo &rarr;</a
+          >
+          <!-- <a
+            href="https://discord.gg/pydat66RY"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hero-discord"
+            data-astro-cid-bbe6dxrz
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="currentColor"
+              aria-hidden="true"
+              data-astro-cid-bbe6dxrz
+            >
+              <path
+                d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z"
+                data-astro-cid-bbe6dxrz
+              ></path>
+            </svg>
+            Join Discord
+          </a> -->
+          <a
+            href="https://github.com/Lum1104/Understand-Anything"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hero-secondary"
+            data-astro-cid-bbe6dxrz
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+              fill="currentColor"
+              style="vertical-align: -2px; margin-right: 4px"
+              data-astro-cid-bbe6dxrz
+            >
+              <path
+                d="M12 .587l3.668 7.568L24 9.306l-6 5.986 1.416 8.421L12 19.897l-7.416 3.816L6 15.292 0 9.306l8.332-1.151z"
+                data-astro-cid-bbe6dxrz
+              ></path>
+            </svg>
+            Star on GitHub
+          </a>
+        </div>
+        <a
+          href="https://trendshift.io/repositories/23482"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hero-trendshift anim anim-5"
+          data-astro-cid-bbe6dxrz
+        >
+          <img
+            src="https://trendshift.io/api/badge/repositories/23482"
+            alt="Lum1104/Understand-Anything | Trendshift"
+            width="250"
+            height="55"
+            loading="lazy"
+            data-astro-cid-bbe6dxrz
+          />
+        </a>
+        <!-- <a
+          href="mailto:lum@understand-anything.com"
+          class="hero-enterprise anim anim-5"
+          data-astro-cid-bbe6dxrz
+        >
+          <span class="hero-enterprise-label" data-astro-cid-bbe6dxrz
+            >Enterprise</span
+          >
+          <span class="hero-enterprise-divider" data-astro-cid-bbe6dxrz
+            >&middot;</span
+          >
+          <span class="hero-enterprise-email" data-astro-cid-bbe6dxrz
+            >lum@understand-anything.com</span
+          >
+          <span class="hero-enterprise-arrow" data-astro-cid-bbe6dxrz
+            >&rarr;</span
+          >
+        </a> -->
+        <!-- <a
+          href="https://lum.is-a.dev/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hero-author anim anim-5"
+          data-astro-cid-bbe6dxrz
+        >
+          <span class="hero-author-label" data-astro-cid-bbe6dxrz>Author</span>
+          <span class="hero-author-divider" data-astro-cid-bbe6dxrz
+            >&middot;</span
+          >
+          <span class="hero-author-handle" data-astro-cid-bbe6dxrz
+            >Lum1104</span
+          >
+          <span class="hero-author-arrow" data-astro-cid-bbe6dxrz>&rarr;</span>
+        </a> -->
+        <details class="hero-subscribe anim anim-6" data-astro-cid-bbe6dxrz>
+          <summary class="hero-subscribe-toggle" data-astro-cid-bbe6dxrz>
+            <span data-astro-cid-bbe6dxrz>Subscribe to release updates</span>
+            <svg
+              class="hero-subscribe-chevron"
+              viewBox="0 0 24 24"
+              width="14"
+              height="14"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+              data-astro-cid-bbe6dxrz
+            >
+              <polyline
+                points="6 9 12 15 18 9"
+                data-astro-cid-bbe6dxrz
+              ></polyline>
+            </svg>
+          </summary>
+          <div class="hero-subscribe-frame" data-astro-cid-bbe6dxrz>
+            <p class="hero-subscribe-hint" data-astro-cid-bbe6dxrz>
+              No spam, unsubscribe anytime
+            </p>
+            <iframe
+              src="https://yuxianglin.substack.com/embed"
+              title="Subscribe to release updates"
+              width="480"
+              height="150"
+              loading="lazy"
+              scrolling="no"
+              frameborder="0"
+              data-astro-cid-bbe6dxrz
+            ></iframe>
+          </div>
+        </details>
+      </div>
+    </section>
+    <section class="problem" data-astro-cid-oo6sugl5>
+      <h2 class="problem-heading reveal" data-astro-cid-oo6sugl5>
+        Most code graphs show you
+        <span
+          style="
+            display: inline;
+            background: linear-gradient(135deg, #c9867a, #b8865c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+          "
+          data-astro-cid-oo6sugl5
+          >structure</span
+        >.<br data-astro-cid-oo6sugl5 />
+        Files, functions, edges. A map with no legend.
+      </h2>
+      <p class="problem-promise reveal" data-astro-cid-oo6sugl5>
+        We show you
+        <span
+          style="
+            display: inline;
+            background: linear-gradient(135deg, #b8865c, #d4a574);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+          "
+          data-astro-cid-oo6sugl5
+          >meaning</span
+        >
+        &mdash; how your code maps to real business domains, processes, and
+        flows.
+      </p>
+      <div
+        class="problem-compare reveal reveal-delay-1"
+        data-astro-cid-oo6sugl5
+      >
+        <div class="problem-card problem-card--them" data-astro-cid-oo6sugl5>
+          <div class="problem-card-label" data-astro-cid-oo6sugl5>
+            Typical code graph
+          </div>
+          <div class="problem-card-visual" data-astro-cid-oo6sugl5>
+            <svg
+              viewBox="0 0 320 200"
+              class="hairball"
+              aria-label="A tangled, unreadable graph of dots and lines"
+              data-astro-cid-oo6sugl5
+            >
+              <!-- scattered nodes -->
+              <circle cx="60" cy="40" r="6" data-astro-cid-oo6sugl5></circle>
+              <circle cx="140" cy="25" r="8" data-astro-cid-oo6sugl5></circle>
+              <circle cx="220" cy="50" r="5" data-astro-cid-oo6sugl5></circle>
+              <circle cx="280" cy="30" r="7" data-astro-cid-oo6sugl5></circle>
+              <circle cx="40" cy="100" r="7" data-astro-cid-oo6sugl5></circle>
+              <circle cx="100" cy="80" r="5" data-astro-cid-oo6sugl5></circle>
+              <circle cx="170" cy="95" r="9" data-astro-cid-oo6sugl5></circle>
+              <circle cx="250" cy="90" r="6" data-astro-cid-oo6sugl5></circle>
+              <circle cx="300" cy="110" r="5" data-astro-cid-oo6sugl5></circle>
+              <circle cx="80" cy="150" r="6" data-astro-cid-oo6sugl5></circle>
+              <circle cx="150" cy="160" r="7" data-astro-cid-oo6sugl5></circle>
+              <circle cx="210" cy="145" r="5" data-astro-cid-oo6sugl5></circle>
+              <circle cx="270" cy="165" r="8" data-astro-cid-oo6sugl5></circle>
+              <circle cx="120" cy="120" r="4" data-astro-cid-oo6sugl5></circle>
+              <circle cx="190" cy="130" r="6" data-astro-cid-oo6sugl5></circle>
+              <circle cx="50" cy="180" r="5" data-astro-cid-oo6sugl5></circle>
+              <circle cx="160" cy="185" r="4" data-astro-cid-oo6sugl5></circle>
+              <circle cx="240" cy="180" r="6" data-astro-cid-oo6sugl5></circle>
+              <!-- tangled edges -->
+              <line
+                x1="60"
+                y1="40"
+                x2="140"
+                y2="25"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="140"
+                y1="25"
+                x2="220"
+                y2="50"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="220"
+                y1="50"
+                x2="280"
+                y2="30"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="40"
+                y1="100"
+                x2="170"
+                y2="95"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="100"
+                y1="80"
+                x2="250"
+                y2="90"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="170"
+                y1="95"
+                x2="300"
+                y2="110"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="60"
+                y1="40"
+                x2="100"
+                y2="80"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="140"
+                y1="25"
+                x2="170"
+                y2="95"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="80"
+                y1="150"
+                x2="150"
+                y2="160"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="150"
+                y1="160"
+                x2="270"
+                y2="165"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="120"
+                y1="120"
+                x2="190"
+                y2="130"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="190"
+                y1="130"
+                x2="210"
+                y2="145"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="40"
+                y1="100"
+                x2="80"
+                y2="150"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="250"
+                y1="90"
+                x2="270"
+                y2="165"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="100"
+                y1="80"
+                x2="120"
+                y2="120"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="170"
+                y1="95"
+                x2="150"
+                y2="160"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="280"
+                y1="30"
+                x2="300"
+                y2="110"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="210"
+                y1="145"
+                x2="240"
+                y2="180"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="50"
+                y1="180"
+                x2="160"
+                y2="185"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="160"
+                y1="185"
+                x2="240"
+                y2="180"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="60"
+                y1="40"
+                x2="250"
+                y2="90"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="40"
+                y1="100"
+                x2="210"
+                y2="145"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="120"
+                y1="120"
+                x2="270"
+                y2="165"
+                data-astro-cid-oo6sugl5
+              ></line>
+              <line
+                x1="80"
+                y1="150"
+                x2="190"
+                y2="130"
+                data-astro-cid-oo6sugl5
+              ></line>
+            </svg>
+          </div>
+          <p class="problem-card-caption" data-astro-cid-oo6sugl5>
+            23 nodes. 34 edges. Now what?
+          </p>
+        </div>
+        <div class="problem-card problem-card--us" data-astro-cid-oo6sugl5>
+          <div class="problem-card-label" data-astro-cid-oo6sugl5>
+            Understand Anything
+          </div>
+          <div class="problem-card-visual" data-astro-cid-oo6sugl5>
+            <div class="domain-preview" data-astro-cid-oo6sugl5>
+              <div class="domain-group" data-astro-cid-oo6sugl5>
+                <span class="domain-badge" data-astro-cid-oo6sugl5
+                  >Authentication</span
+                >
+                <span class="domain-item" data-astro-cid-oo6sugl5>login()</span>
+                <span class="domain-item" data-astro-cid-oo6sugl5
+                  >verify_token()</span
+                >
+                <span class="domain-item" data-astro-cid-oo6sugl5
+                  >session management</span
+                >
+              </div>
+              <div class="domain-group" data-astro-cid-oo6sugl5>
+                <span class="domain-badge" data-astro-cid-oo6sugl5
+                  >User Lifecycle</span
+                >
+                <span class="domain-item" data-astro-cid-oo6sugl5
+                  >create_user()</span
+                >
+                <span class="domain-item" data-astro-cid-oo6sugl5
+                  >get_profile()</span
+                >
+                <span class="domain-item" data-astro-cid-oo6sugl5
+                  >permissions</span
+                >
+              </div>
+              <div class="domain-group" data-astro-cid-oo6sugl5>
+                <span class="domain-badge" data-astro-cid-oo6sugl5
+                  >Data Layer</span
+                >
+                <span class="domain-item" data-astro-cid-oo6sugl5
+                  >db_connect()</span
+                >
+                <span class="domain-item" data-astro-cid-oo6sugl5
+                  >migrations</span
+                >
+                <span class="domain-item" data-astro-cid-oo6sugl5>models</span>
+              </div>
+            </div>
+          </div>
+          <p class="problem-card-caption" data-astro-cid-oo6sugl5>
+            Auth flow. Session management. Now you understand.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- Live Demo -->
+    <section class="showcase showcase--demo" data-astro-cid-xyg7ob6d>
+      <span
+        class="showcase-label showcase-label--accent reveal"
+        data-astro-cid-xyg7ob6d
+        >Live Demo</span
+      >
+      <h2 class="showcase-heading reveal" data-astro-cid-xyg7ob6d>
+        See what your code is
+        <span
+          style="
+            display: inline;
+            background: linear-gradient(135deg, #b8865c, #d4a574);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+          "
+          data-astro-cid-xyg7ob6d
+          >really</span
+        >
+        doing
+      </h2>
+      <p
+        class="showcase-desc showcase-desc--wide reveal"
+        data-astro-cid-xyg7ob6d
+      >
+        Explore every file, function, and dependency &mdash; or switch to
+        <span
+          style="
+            display: inline;
+            background: linear-gradient(135deg, #b8865c, #d4a574);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+          "
+          data-astro-cid-xyg7ob6d
+          >business knowledge</span
+        >
+        mode and watch your code transform into authentication flows, payment
+        pipelines, and user lifecycles. Not just a map.
+        <strong data-astro-cid-xyg7ob6d
+          >The story behind your codebase, fully interactive.</strong
+        >
+      </p>
+      <div
+        class="showcase-frame showcase-frame--featured reveal reveal-delay-1"
+        data-astro-cid-xyg7ob6d
+      >
+        <div class="showcase-titlebar" data-astro-cid-xyg7ob6d>
+          <span class="dot red" data-astro-cid-xyg7ob6d></span>
+          <span class="dot yellow" data-astro-cid-xyg7ob6d></span>
+          <span class="dot green" data-astro-cid-xyg7ob6d></span>
+          <span class="showcase-titlebar-text" data-astro-cid-xyg7ob6d
+            >Interactive Dashboard</span
+          >
+        </div>
+        <div class="showcase-iframe-wrap" data-astro-cid-xyg7ob6d>
+          <iframe
+            src="/demo/index.html"
+            title="Understand Anything — live demo"
+            class="showcase-iframe"
+            loading="lazy"
+            data-astro-cid-xyg7ob6d
+          ></iframe>
+        </div>
+      </div>
+      <div
+        class="showcase-features reveal reveal-delay-2"
+        data-astro-cid-xyg7ob6d
+      >
+        <span class="showcase-pill" data-astro-cid-xyg7ob6d
+          >Hierarchical drill-down</span
+        >
+        <span class="showcase-pill" data-astro-cid-xyg7ob6d>Fuzzy search</span>
+        <span class="showcase-pill" data-astro-cid-xyg7ob6d
+          >Filter by type</span
+        >
+        <span class="showcase-pill" data-astro-cid-xyg7ob6d
+          >26+ file types</span
+        >
+        <span
+          class="showcase-pill showcase-pill--accent"
+          data-astro-cid-xyg7ob6d
+          >Domain mapping</span
+        >
+        <span
+          class="showcase-pill showcase-pill--accent"
+          data-astro-cid-xyg7ob6d
+          >Business flows</span
+        >
+        <span
+          class="showcase-pill showcase-pill--accent"
+          data-astro-cid-xyg7ob6d
+          >Process steps</span
+        >
+        <span
+          class="showcase-pill showcase-pill--accent"
+          data-astro-cid-xyg7ob6d
+          >AI-generated tours</span
+        >
+      </div>
+    </section>
+    <section class="community-video" data-astro-cid-72q5uvwj>
+      <span class="community-video-label reveal" data-astro-cid-72q5uvwj
+        >Community</span
+      >
+      <h2 class="community-video-heading reveal" data-astro-cid-72q5uvwj>
+        A walkthrough from the
+        <span
+          style="
+            display: inline;
+            background: linear-gradient(135deg, #b8865c, #d4a574);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+          "
+          data-astro-cid-72q5uvwj
+          >community</span
+        >
+      </h2>
+      <p class="community-video-desc reveal" data-astro-cid-72q5uvwj>
+        A community-made video tour by
+        <a
+          class="community-video-credit"
+          href="https://www.youtube.com/watch?v=VmIUXVlt7_I"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-astro-cid-72q5uvwj
+          >Better Stack</a
+        >.
+      </p>
+      <div
+        class="community-video-frame reveal reveal-delay-1"
+        data-astro-cid-72q5uvwj
+      >
+        <div class="community-video-titlebar" data-astro-cid-72q5uvwj>
+          <span class="dot red" data-astro-cid-72q5uvwj></span>
+          <span class="dot yellow" data-astro-cid-72q5uvwj></span>
+          <span class="dot green" data-astro-cid-72q5uvwj></span>
+          <span class="community-video-titlebar-text" data-astro-cid-72q5uvwj
+            >YouTube · Better Stack</span
+          >
+        </div>
+        <div class="community-video-iframe-wrap" data-astro-cid-72q5uvwj>
+          <iframe
+            src="https://www.youtube.com/embed/VmIUXVlt7_I?si=IB3cjpjbq9wis5D7"
+            title="Community video by Better Stack — Understand Anything walkthrough"
+            class="community-video-iframe"
+            loading="lazy"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+            data-astro-cid-72q5uvwj
+          ></iframe>
+        </div>
+      </div>
+    </section>
+    <section class="features" data-astro-cid-vnivfuh2>
+      <div class="features-grid" data-astro-cid-vnivfuh2>
+        <div class="feature-card reveal reveal-delay-1" data-astro-cid-vnivfuh2>
+          <span class="feature-icon grad" data-astro-cid-vnivfuh2>◈</span>
+          <div class="feature-body" data-astro-cid-vnivfuh2>
+            <h3 class="feature-title" data-astro-cid-vnivfuh2>
+              Interactive Knowledge Graph
+            </h3>
+            <p class="feature-desc" data-astro-cid-vnivfuh2>
+              Explorable graph with hierarchical drill-down, smart layout, and
+              community clustering.
+            </p>
+          </div>
+        </div>
+        <div class="feature-card reveal reveal-delay-2" data-astro-cid-vnivfuh2>
+          <span class="feature-icon grad" data-astro-cid-vnivfuh2>⬡</span>
+          <div class="feature-body" data-astro-cid-vnivfuh2>
+            <h3 class="feature-title" data-astro-cid-vnivfuh2>
+              Beyond Code Analysis
+            </h3>
+            <p class="feature-desc" data-astro-cid-vnivfuh2>
+              Dockerfiles, Terraform, SQL, Markdown, and 26+ file types in one
+              unified graph.
+            </p>
+          </div>
+        </div>
+        <div class="feature-card reveal reveal-delay-1" data-astro-cid-vnivfuh2>
+          <span class="feature-icon grad" data-astro-cid-vnivfuh2>⊘</span>
+          <div class="feature-body" data-astro-cid-vnivfuh2>
+            <h3 class="feature-title" data-astro-cid-vnivfuh2>
+              Smart Filtering &amp; Search
+            </h3>
+            <p class="feature-desc" data-astro-cid-vnivfuh2>
+              Filter by type, complexity, or layer. Fuzzy and semantic search to
+              find anything.
+            </p>
+          </div>
+        </div>
+        <div class="feature-card reveal reveal-delay-2" data-astro-cid-vnivfuh2>
+          <span class="feature-icon grad" data-astro-cid-vnivfuh2>⎙</span>
+          <div class="feature-body" data-astro-cid-vnivfuh2>
+            <h3 class="feature-title" data-astro-cid-vnivfuh2>
+              Export &amp; Share
+            </h3>
+            <p class="feature-desc" data-astro-cid-vnivfuh2>
+              High-quality PNG, SVG, or filtered JSON for docs, presentations,
+              or analysis.
+            </p>
+          </div>
+        </div>
+        <div class="feature-card reveal reveal-delay-1" data-astro-cid-vnivfuh2>
+          <span class="feature-icon grad" data-astro-cid-vnivfuh2>⟿</span>
+          <div class="feature-body" data-astro-cid-vnivfuh2>
+            <h3 class="feature-title" data-astro-cid-vnivfuh2>
+              Dependency Path Finder
+            </h3>
+            <p class="feature-desc" data-astro-cid-vnivfuh2>
+              Shortest path between any two components. See how your system
+              connects.
+            </p>
+          </div>
+        </div>
+        <div class="feature-card reveal reveal-delay-2" data-astro-cid-vnivfuh2>
+          <span class="feature-icon grad" data-astro-cid-vnivfuh2>⟐</span>
+          <div class="feature-body" data-astro-cid-vnivfuh2>
+            <h3 class="feature-title" data-astro-cid-vnivfuh2>
+              Guided Tours &amp; Onboarding
+            </h3>
+            <p class="feature-desc" data-astro-cid-vnivfuh2>
+              AI-generated walkthroughs that teach the codebase step by step.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="install" id="install" data-astro-cid-ryjlwm3k>
+      <div class="install-inner reveal" data-astro-cid-ryjlwm3k>
+        <h2 class="install-title" data-astro-cid-ryjlwm3k>
+          Get started in
+          <span class="grad" data-astro-cid-ryjlwm3k>30 seconds</span>.
+        </h2>
+        <div class="install-code" data-astro-cid-ryjlwm3k>
+          <div class="install-code-header" data-astro-cid-ryjlwm3k>
+            <span class="install-code-dot" data-astro-cid-ryjlwm3k></span>
+            <span class="install-code-label" data-astro-cid-ryjlwm3k
+              >Claude Code</span
+            >
+            <button
+              class="install-copy"
+              id="copy-btn"
+              type="button"
+              aria-label="Copy to clipboard"
+              data-astro-cid-ryjlwm3k
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="16"
+                height="16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                data-astro-cid-ryjlwm3k
+              >
+                <rect
+                  x="9"
+                  y="9"
+                  width="13"
+                  height="13"
+                  rx="2"
+                  ry="2"
+                  data-astro-cid-ryjlwm3k
+                ></rect>
+                <path
+                  d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+                  data-astro-cid-ryjlwm3k
+                ></path>
+              </svg>
+              <span class="install-copy-label" data-astro-cid-ryjlwm3k
+                >Copy</span
+              >
+            </button>
+          </div>
+          <pre
+            id="install-snippet"
+            data-astro-cid-ryjlwm3k
+          ><code data-astro-cid-ryjlwm3k><span class="cmd" data-astro-cid-ryjlwm3k>/plugin marketplace add</span> Lum1104/Understand-Anything
+<span class="cmd" data-astro-cid-ryjlwm3k>/plugin install</span> understand-anything
+<span class="cmd" data-astro-cid-ryjlwm3k>/understand</span></code></pre>
+        </div>
+        <p class="install-note" data-astro-cid-ryjlwm3k>
+          Works with <strong data-astro-cid-ryjlwm3k>Claude Code</strong>,
+          <strong data-astro-cid-ryjlwm3k>Codex</strong>,
+          <strong data-astro-cid-ryjlwm3k>OpenCode</strong>,
+          <strong data-astro-cid-ryjlwm3k>Gemini CLI</strong>, and more.
+        </p>
+      </div>
+    </section>
+    <script type="module">
+      const e = document.getElementById("copy-btn"),
+        n = document.getElementById("install-snippet");
+      e &&
+        n &&
+        e.addEventListener("click", async () => {
+          const o = n.textContent || "";
+          await navigator.clipboard.writeText(o.trim());
+          const t = e.querySelector(".install-copy-label");
+          t &&
+            ((t.textContent = "Copied!"),
+            setTimeout(() => {
+              t.textContent = "Copy";
+            }, 2e3));
+        });
+    </script>
+    <footer class="footer" data-astro-cid-sz7xmlte>
+      <div class="footer-inner" data-astro-cid-sz7xmlte>
+        <span class="footer-logo" data-astro-cid-sz7xmlte
+          >Understand Anything</span
+        >
+        <div class="footer-links" data-astro-cid-sz7xmlte>
+          <a
+            href="https://github.com/Lum1104/Understand-Anything"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-astro-cid-sz7xmlte
+            >GitHub</a
+          >
+          <span class="footer-sep" data-astro-cid-sz7xmlte>&middot;</span>
+          <!-- <a
+            href="https://discord.gg/pydat66RY"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-astro-cid-sz7xmlte
+            >Discord</a
+          > -->
+          <span class="footer-sep" data-astro-cid-sz7xmlte>&middot;</span>
+          <a href="/demo/" data-astro-cid-sz7xmlte>Live Demo</a>
+          <span class="footer-sep" data-astro-cid-sz7xmlte>&middot;</span>
+          <!-- <a href="mailto:lum@understand-anything.com" data-astro-cid-sz7xmlte
+            >Contact</a
+          > -->
+          <span class="footer-sep" data-astro-cid-sz7xmlte>&middot;</span>
+          <a
+            href="https://github.com/Lum1104/Understand-Anything/blob/main/LICENSE"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-astro-cid-sz7xmlte
+            >MIT License</a
+          >
+        </div>
+        <p class="footer-note" data-astro-cid-sz7xmlte>
+          Graphs that teach. Built for AI coding assistants.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
+<script type="module">
+  const s = new IntersectionObserver(
+    (e) => {
+      e.forEach((r) => {
+        r.isIntersecting &&
+          (r.target.classList.add("visible"), s.unobserve(r.target));
+      });
+    },
+    { threshold: 0.15 }
+  );
+  document.querySelectorAll(".reveal").forEach((e) => s.observe(e));
+</script>
